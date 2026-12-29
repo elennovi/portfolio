@@ -38,6 +38,12 @@
 }
 
 /* ----------- BORDERS ----------- */
+@property --gradient-angle {
+  syntax: '<angle>';
+  initial-value: 91deg;
+  inherits: false;
+}
+
 @mixin border-bottom-top {
   position: relative;
 
@@ -48,7 +54,16 @@
     padding: 1px;
     border-radius: inherit;
 
-    background: var(--gradient-light-bottom-top);
+    --gradient-angle: 155deg;
+    background: linear-gradient(
+      var(--gradient-angle),
+      var(--gradient-light-bottom-top)
+    );
+
+    -webkit-transition: --gradient-angle 600ms;
+    -moz-transition: --gradient-angle 600ms;
+    -o-transition: --gradient-angle 600ms;
+    transition: --gradient-angle 600ms;
 
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
@@ -68,7 +83,16 @@
     padding: 1px;
     border-radius: inherit;
 
-    background: var(--gradient-light-top-bottom);
+    --gradient-angle: 155deg;
+    background: linear-gradient(
+      var(--gradient-angle),
+      var(--gradient-light-top-bottom)
+    );
+
+    -webkit-transition: --gradient-angle 600ms;
+    -moz-transition: --gradient-angle 600ms;
+    -o-transition: --gradient-angle 600ms;
+    transition: --gradient-angle 600ms;
 
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
@@ -88,7 +112,16 @@
     padding: 1px;
     border-radius: inherit;
 
-    background: var(--gradient-light-right-left);
+    --gradient-angle: 91deg;
+    background: linear-gradient(
+      var(--gradient-angle),
+      var(--gradient-light-right-left)
+    );
+
+    -webkit-transition: --gradient-angle 600ms;
+    -moz-transition: --gradient-angle 600ms;
+    -o-transition: --gradient-angle 600ms;
+    transition: --gradient-angle 600ms;
 
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
@@ -98,9 +131,11 @@
   }
 }
 
+
+
 @mixin border-left-right {
   position: relative;
-  
+
   &::after {
     content: '';
     position: absolute;
@@ -108,12 +143,27 @@
     padding: 1px;
     border-radius: inherit;
 
-    background: var(--gradient-light-left-right);
+    --gradient-angle: 91deg;
+    background: linear-gradient(
+      var(--gradient-angle),
+      var(--gradient-light-left-right)
+    );
+
+    -webkit-transition: --gradient-angle 600ms;
+    -moz-transition: --gradient-angle 600ms;
+    -o-transition: --gradient-angle 600ms;
+    transition: --gradient-angle 600ms;
 
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
 
     pointer-events: none;
+  }
+}
+
+@mixin border-shine {
+  &::after {
+    --gradient-angle: 360deg;
   }
 }

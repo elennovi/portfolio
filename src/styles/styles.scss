@@ -14,10 +14,10 @@
     --blurred-five: #B8135099;
 
     // Gradients
-    --gradient-light-top-bottom: linear-gradient(155deg, var(--secondary-one) 0.05%, var(--blurred-two) 73.19%);
-    --gradient-light-bottom-top: linear-gradient(155deg, var(--blurred-two) 0.05%, var(--secondary-one) 73.19%);
-    --gradient-light-left-right: linear-gradient(91deg, var(--secondary-one) 0.14%, var(--blurred-two) 99.5%);
-    --gradient-light-right-left: linear-gradient(91deg, var(--blurred-two) 0.14%, var(--secondary-one) 99.5%);
+    --gradient-light-top-bottom: var(--secondary-one) 0.05%, var(--blurred-two) 73.19%;
+    --gradient-light-bottom-top: var(--blurred-two) 0.05%, var(--secondary-one) 73.19%;
+    --gradient-light-left-right: var(--secondary-one) 0.14%, var(--blurred-two) 99.5%;
+    --gradient-light-right-left: var(--blurred-two) 0.14%, var(--secondary-one) 99.5%;
 
     // Spacing
     --spacing-3xs: 4px;

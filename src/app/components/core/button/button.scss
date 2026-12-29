@@ -1,0 +1,59 @@
+@use '../../../../styles/mixins.scss' as mixins;
+
+.button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-xxs);
+  padding: var(--spacing-xs);  
+
+  color: var(--secondary-one);
+  background-color: var(--blurred-three);
+  border-radius: var(--border-radius-normal);
+
+  width: fit-content;
+
+  cursor: pointer;
+
+  -webkit-transition: all 600ms;
+  -moz-transition: all 600ms;
+  -o-transition: all 600ms;
+  transition: all 600ms;
+
+  @include mixins.platform(tablet, mobile) {
+    padding: var(--spacing-xxs) var(--spacing-xs);
+  }
+
+  &:hover {
+    @include mixins.border-shine;
+
+    background-color: var(--blurred-two);
+    color: var(--secondary-two);
+  }
+
+  &:active {
+    text-decoration: underline;
+  }
+
+  &__icon {
+    color: inherit;
+  }
+
+  &__title {
+    font-family: var(--font-family);
+    font-size: 16px;
+    font-weight: 200;
+    line-height: normal;
+
+    color: inherit;
+
+    width: fit-content;
+
+    @include mixins.platform(tablet, mobile) {
+      font-size: 14px;
+    }
+  }
+
+  @include mixins.border-left-right;
+}
