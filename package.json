@@ -1,13 +1,13 @@
 {
   "name": "portfolio",
-  "version": "1.0.1",
+  "version": "1.0.4",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "github-build": "ng build --configuration production --base-href 'https://elennovi.github.io/portfolio/'",
+    "github-build": "ng build --configuration production --base-href /portfolio/",
     "github-deploy": "npx angular-cli-ghpages --dir=dist/portfolio/browser --no-silent"
   },
   "prettier": {
